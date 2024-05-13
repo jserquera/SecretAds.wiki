@@ -5,7 +5,7 @@ Se crea esta Wiki para que cualquiera pueda aprender y también contribuir subie
 
 # Cómo quitar el filtro externo de la pantalla
 
-En YouTube se explica en varios vídeos, por ejemplo [este](https://youtu.be/zL_HAmWQTgA). Es interesante leer la descripción y los comentarios.
+En YouTube se explica en varios vídeos, por ejemplo en [este](https://youtu.be/zL_HAmWQTgA). Es interesante leer la descripción y los comentarios.
 
 
 # ¿Se puede hacer lo mismo con televisores?
