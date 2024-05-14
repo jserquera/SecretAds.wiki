@@ -18,4 +18,6 @@ Se ha intentado quitar el filtro a una TV Telefunken de 22'' sin buenos resultad
 
 Soluciones a este problema son bienvenidas.
 
+![](https://github.com/jserquera/SecretAds/blob/main/Wiki/Images/20240510_092335.jpg?raw=true)
+
 --- en construcción ---
