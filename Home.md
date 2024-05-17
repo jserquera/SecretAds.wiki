@@ -14,7 +14,7 @@ Sería interesante por varias razones. Una pantalla panorámica tiene mejor pres
 
 ## Problemas encontrados
 
-Se ha intentado quitar el filtro a una TV Telefunken de 22'' sin buenos resultados. Con un cúter se pueden hacer incisiones pero el filtro no se desconcha como en el vídeo anterior.
+Se ha intentado quitar el filtro a una TV Telefunken de 22'' sin buenos resultados. Con un cúter se puede hacer incisiones pero el filtro no se desconcha como aparece en el vídeo anterior.
 
 Soluciones a este problema son bienvenidas.
 
