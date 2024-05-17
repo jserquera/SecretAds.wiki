@@ -20,4 +20,16 @@ Soluciones a este problema son bienvenidas.
 
 ![](https://github.com/jserquera/SecretAds/blob/main/Wiki/Images/20240510_092335.jpg?raw=true)
 
+
+# Cómo adquirir Película polarizante
+
+Se ha obtenido buenos resultados con: Película polarizante, 300 x 200 x 0,2 mm, Lineal 90 Grados, Tipo ST-38-20.
+
+Costó 22 € en 2022.
+
+Hay que fijarse si es autoadhesiva o no. Para hacer ajustes y poder cambiar de posición en el escaparate es preferible que no sea autoadhesiva.
+
+Si se tiene suerte de encontrar el producto en comercios locales, es lo más recomendable. Para compras por Internet se ha visto precios mucho más reducidos en Aliexpress pero hay que comprar muchas unidades en el pedido.
+
+
 --- en construcción ---
