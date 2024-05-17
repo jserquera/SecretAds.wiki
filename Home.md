@@ -23,6 +23,8 @@ Soluciones a este problema son bienvenidas.
 
 # Cómo adquirir película polarizante
 
+Es el elemento que se coloca en el cristal del escaparate.
+
 Se ha obtenido buenos resultados con: Película polarizante, 300 x 200 x 0,2 mm, Lineal 90 Grados, Tipo ST-38-20.
 
 Costó 22 € en 2022.
