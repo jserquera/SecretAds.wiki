@@ -16,10 +16,11 @@ Sería interesante por varias razones. Una pantalla panorámica tiene mejor pres
 
 Se ha intentado quitar el filtro a una TV Telefunken de 22'' sin buenos resultados. Con un cúter se puede hacer incisiones pero el filtro no se desconcha como aparece en el vídeo anterior.
 
-Soluciones a este problema son bienvenidas.
-
+Soluciones a este problema son bienvenidas:
 ![](https://github.com/jserquera/SecretAds/blob/main/Wiki/Images/20240510_092335.jpg?raw=true)
 
+La siguiente imagen muestra cómo sí se ha desconchado el de un monitor de ordenador:
+![](https://github.com/jserquera/SecretAds/blob/main/Wiki/Images/20240510_122557.jpg?raw=true)
 
 # Cómo adquirir película polarizante
 
