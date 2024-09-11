@@ -32,7 +32,7 @@ Costó 22 € en 2022.
 
 Hay que fijarse si es autoadhesiva o no. Para hacer ajustes y poder cambiar de posición en el escaparate es preferible que no sea autoadhesiva.
 
-Si se tiene suerte de encontrar el producto en comercios locales, es lo más recomendable. Para compras por Internet se ha visto precios mucho más reducidos en Aliexpress pero hay que comprar muchas unidades en el pedido.
+Si se tiene suerte de encontrar el producto en comercios locales, es lo más recomendable. Para compras por Internet se ha visto sitios con precios muy reducidos, pero a veces hay que comprar muchas unidades en el pedido.
 
 
 --- en construcción ---
